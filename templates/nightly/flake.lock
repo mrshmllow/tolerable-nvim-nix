@@ -120,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792822564,
-        "narHash": "sha256-GerVM7h092JmWqny/n6ogHfJ1bhsOoKS5ZO8vAMDcLg=",
+        "lastModified": 1795319219,
+        "narHash": "sha256-XgrWw6IjnsZy1j2CMnzAD75GmxNooGKbvtTNRiiE7C8=",
         "owner": "wires-org",
         "repo": "tolerable-nvim-nix",
-        "rev": "f6e3d7ebcc39ccb3180500e19c1ef3d5a76b40ec",
+        "rev": "eb689b14a86645641c8cd8e9aaffe82c5e8858f0",
         "type": "github"
       },
       "original": {
